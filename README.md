@@ -19,6 +19,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0283-move-zeroes](https://github.com/asu0609/repo/tree/master/0283-move-zeroes) |
 | [0540-single-element-in-a-sorted-array](https://github.com/asu0609/repo/tree/master/0540-single-element-in-a-sorted-array) |
 | [0704-binary-search](https://github.com/asu0609/repo/tree/master/0704-binary-search) |
+| [1539-kth-missing-positive-number](https://github.com/asu0609/repo/tree/master/1539-kth-missing-positive-number) |
 | [1901-find-a-peak-element-ii](https://github.com/asu0609/repo/tree/master/1901-find-a-peak-element-ii) |
 ## Math
 |  |
@@ -43,6 +44,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0240-search-a-2d-matrix-ii](https://github.com/asu0609/repo/tree/master/0240-search-a-2d-matrix-ii) |
 | [0540-single-element-in-a-sorted-array](https://github.com/asu0609/repo/tree/master/0540-single-element-in-a-sorted-array) |
 | [0704-binary-search](https://github.com/asu0609/repo/tree/master/0704-binary-search) |
+| [1539-kth-missing-positive-number](https://github.com/asu0609/repo/tree/master/1539-kth-missing-positive-number) |
 | [1901-find-a-peak-element-ii](https://github.com/asu0609/repo/tree/master/1901-find-a-peak-element-ii) |
 ## Hash Table
 |  |
