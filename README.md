@@ -21,6 +21,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0240-search-a-2d-matrix-ii](https://github.com/asu0609/repo/tree/master/0240-search-a-2d-matrix-ii) |
 | [0260-single-number-iii](https://github.com/asu0609/repo/tree/master/0260-single-number-iii) |
 | [0283-move-zeroes](https://github.com/asu0609/repo/tree/master/0283-move-zeroes) |
+| [0455-assign-cookies](https://github.com/asu0609/repo/tree/master/0455-assign-cookies) |
 | [0540-single-element-in-a-sorted-array](https://github.com/asu0609/repo/tree/master/0540-single-element-in-a-sorted-array) |
 | [0704-binary-search](https://github.com/asu0609/repo/tree/master/0704-binary-search) |
 | [0912-sort-an-array](https://github.com/asu0609/repo/tree/master/0912-sort-an-array) |
@@ -66,6 +67,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/asu0609/repo/tree/master/0169-majority-element) |
+| [0455-assign-cookies](https://github.com/asu0609/repo/tree/master/0455-assign-cookies) |
 | [0912-sort-an-array](https://github.com/asu0609/repo/tree/master/0912-sort-an-array) |
 ## Counting
 |  |
@@ -83,6 +85,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0283-move-zeroes](https://github.com/asu0609/repo/tree/master/0283-move-zeroes) |
+| [0455-assign-cookies](https://github.com/asu0609/repo/tree/master/0455-assign-cookies) |
 ## Heap (Priority Queue)
 |  |
 | ------- |
@@ -115,4 +118,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0078-subsets](https://github.com/asu0609/repo/tree/master/0078-subsets) |
+## Greedy
+|  |
+| ------- |
+| [0455-assign-cookies](https://github.com/asu0609/repo/tree/master/0455-assign-cookies) |
+## Quicksort
+|  |
+| ------- |
+| [0455-assign-cookies](https://github.com/asu0609/repo/tree/master/0455-assign-cookies) |
 <!---LeetCode Topics End-->
