@@ -26,6 +26,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0455-assign-cookies](https://github.com/asu0609/repo/tree/master/0455-assign-cookies) |
 | [0540-single-element-in-a-sorted-array](https://github.com/asu0609/repo/tree/master/0540-single-element-in-a-sorted-array) |
 | [0704-binary-search](https://github.com/asu0609/repo/tree/master/0704-binary-search) |
+| [0860-lemonade-change](https://github.com/asu0609/repo/tree/master/0860-lemonade-change) |
 | [0912-sort-an-array](https://github.com/asu0609/repo/tree/master/0912-sort-an-array) |
 | [1539-kth-missing-positive-number](https://github.com/asu0609/repo/tree/master/1539-kth-missing-positive-number) |
 | [1901-find-a-peak-element-ii](https://github.com/asu0609/repo/tree/master/1901-find-a-peak-element-ii) |
@@ -126,6 +127,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0455-assign-cookies](https://github.com/asu0609/repo/tree/master/0455-assign-cookies) |
+| [0860-lemonade-change](https://github.com/asu0609/repo/tree/master/0860-lemonade-change) |
 ## Quicksort
 |  |
 | ------- |
