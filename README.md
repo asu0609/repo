@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0027-remove-element](https://github.com/asu0609/repo/tree/master/0027-remove-element) |
 | [0033-search-in-rotated-sorted-array](https://github.com/asu0609/repo/tree/master/0033-search-in-rotated-sorted-array) |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/asu0609/repo/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0041-first-missing-positive](https://github.com/asu0609/repo/tree/master/0041-first-missing-positive) |
@@ -86,6 +87,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Two Pointers
 |  |
 | ------- |
+| [0027-remove-element](https://github.com/asu0609/repo/tree/master/0027-remove-element) |
 | [0283-move-zeroes](https://github.com/asu0609/repo/tree/master/0283-move-zeroes) |
 | [0455-assign-cookies](https://github.com/asu0609/repo/tree/master/0455-assign-cookies) |
 ## Heap (Priority Queue)
