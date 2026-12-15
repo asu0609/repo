@@ -82,6 +82,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0169-majority-element](https://github.com/asu0609/repo/tree/master/0169-majority-element) |
 | [0455-assign-cookies](https://github.com/asu0609/repo/tree/master/0455-assign-cookies) |
 | [0912-sort-an-array](https://github.com/asu0609/repo/tree/master/0912-sort-an-array) |
+| [1859-sorting-the-sentence](https://github.com/asu0609/repo/tree/master/1859-sorting-the-sentence) |
 ## Counting
 |  |
 | ------- |
@@ -96,6 +97,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0409-longest-palindrome](https://github.com/asu0609/repo/tree/master/0409-longest-palindrome) |
 | [1108-defanging-an-ip-address](https://github.com/asu0609/repo/tree/master/1108-defanging-an-ip-address) |
 | [1832-check-if-the-sentence-is-pangram](https://github.com/asu0609/repo/tree/master/1832-check-if-the-sentence-is-pangram) |
+| [1859-sorting-the-sentence](https://github.com/asu0609/repo/tree/master/1859-sorting-the-sentence) |
 ## Two Pointers
 |  |
 | ------- |
@@ -151,4 +153,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0045-jump-game-ii](https://github.com/asu0609/repo/tree/master/0045-jump-game-ii) |
 | [0055-jump-game](https://github.com/asu0609/repo/tree/master/0055-jump-game) |
+## Bubble Sort
+|  |
+| ------- |
+| [1859-sorting-the-sentence](https://github.com/asu0609/repo/tree/master/1859-sorting-the-sentence) |
 <!---LeetCode Topics End-->
