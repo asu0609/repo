@@ -79,6 +79,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0169-majority-element](https://github.com/asu0609/repo/tree/master/0169-majority-element) |
 | [0409-longest-palindrome](https://github.com/asu0609/repo/tree/master/0409-longest-palindrome) |
 | [1832-check-if-the-sentence-is-pangram](https://github.com/asu0609/repo/tree/master/1832-check-if-the-sentence-is-pangram) |
+| [2262-total-appeal-of-a-string](https://github.com/asu0609/repo/tree/master/2262-total-appeal-of-a-string) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/asu0609/repo/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Divide and Conquer
 |  |
@@ -118,6 +119,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1108-defanging-an-ip-address](https://github.com/asu0609/repo/tree/master/1108-defanging-an-ip-address) |
 | [1832-check-if-the-sentence-is-pangram](https://github.com/asu0609/repo/tree/master/1832-check-if-the-sentence-is-pangram) |
 | [1859-sorting-the-sentence](https://github.com/asu0609/repo/tree/master/1859-sorting-the-sentence) |
+| [2262-total-appeal-of-a-string](https://github.com/asu0609/repo/tree/master/2262-total-appeal-of-a-string) |
 | [2785-sort-vowels-in-a-string](https://github.com/asu0609/repo/tree/master/2785-sort-vowels-in-a-string) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/asu0609/repo/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Two Pointers
@@ -177,6 +179,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0045-jump-game-ii](https://github.com/asu0609/repo/tree/master/0045-jump-game-ii) |
 | [0055-jump-game](https://github.com/asu0609/repo/tree/master/0055-jump-game) |
+| [2262-total-appeal-of-a-string](https://github.com/asu0609/repo/tree/master/2262-total-appeal-of-a-string) |
 ## Bubble Sort
 |  |
 | ------- |
