@@ -43,6 +43,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0012-integer-to-roman](https://github.com/asu0609/repo/tree/master/0012-integer-to-roman) |
 | [0013-roman-to-integer](https://github.com/asu0609/repo/tree/master/0013-roman-to-integer) |
 | [0048-rotate-image](https://github.com/asu0609/repo/tree/master/0048-rotate-image) |
+| [0319-bulb-switcher](https://github.com/asu0609/repo/tree/master/0319-bulb-switcher) |
 | [0415-add-strings](https://github.com/asu0609/repo/tree/master/0415-add-strings) |
 ## Matrix
 |  |
@@ -235,4 +236,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2104-sum-of-subarray-ranges](https://github.com/asu0609/repo/tree/master/2104-sum-of-subarray-ranges) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/asu0609/repo/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
