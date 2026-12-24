@@ -231,13 +231,23 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Stack
 |  |
 | ------- |
+| [0901-online-stock-span](https://github.com/asu0609/repo/tree/master/0901-online-stock-span) |
 | [2104-sum-of-subarray-ranges](https://github.com/asu0609/repo/tree/master/2104-sum-of-subarray-ranges) |
 ## Monotonic Stack
 |  |
 | ------- |
+| [0901-online-stock-span](https://github.com/asu0609/repo/tree/master/0901-online-stock-span) |
 | [2104-sum-of-subarray-ranges](https://github.com/asu0609/repo/tree/master/2104-sum-of-subarray-ranges) |
 ## Brainteaser
 |  |
 | ------- |
 | [0319-bulb-switcher](https://github.com/asu0609/repo/tree/master/0319-bulb-switcher) |
+## Design
+|  |
+| ------- |
+| [0901-online-stock-span](https://github.com/asu0609/repo/tree/master/0901-online-stock-span) |
+## Data Stream
+|  |
+| ------- |
+| [0901-online-stock-span](https://github.com/asu0609/repo/tree/master/0901-online-stock-span) |
 <!---LeetCode Topics End-->
