@@ -237,6 +237,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0224-basic-calculator](https://github.com/asu0609/repo/tree/master/0224-basic-calculator) |
+| [0232-implement-queue-using-stacks](https://github.com/asu0609/repo/tree/master/0232-implement-queue-using-stacks) |
 | [0901-online-stock-span](https://github.com/asu0609/repo/tree/master/0901-online-stock-span) |
 | [0907-sum-of-subarray-minimums](https://github.com/asu0609/repo/tree/master/0907-sum-of-subarray-minimums) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/asu0609/repo/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
@@ -254,6 +255,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Design
 |  |
 | ------- |
+| [0232-implement-queue-using-stacks](https://github.com/asu0609/repo/tree/master/0232-implement-queue-using-stacks) |
 | [0901-online-stock-span](https://github.com/asu0609/repo/tree/master/0901-online-stock-span) |
 ## Data Stream
 |  |
@@ -263,4 +265,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0224-basic-calculator](https://github.com/asu0609/repo/tree/master/0224-basic-calculator) |
+## Queue
+|  |
+| ------- |
+| [0232-implement-queue-using-stacks](https://github.com/asu0609/repo/tree/master/0232-implement-queue-using-stacks) |
 <!---LeetCode Topics End-->
