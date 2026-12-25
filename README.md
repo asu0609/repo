@@ -43,6 +43,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0012-integer-to-roman](https://github.com/asu0609/repo/tree/master/0012-integer-to-roman) |
 | [0013-roman-to-integer](https://github.com/asu0609/repo/tree/master/0013-roman-to-integer) |
 | [0048-rotate-image](https://github.com/asu0609/repo/tree/master/0048-rotate-image) |
+| [0224-basic-calculator](https://github.com/asu0609/repo/tree/master/0224-basic-calculator) |
 | [0319-bulb-switcher](https://github.com/asu0609/repo/tree/master/0319-bulb-switcher) |
 | [0415-add-strings](https://github.com/asu0609/repo/tree/master/0415-add-strings) |
 ## Matrix
@@ -114,6 +115,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0013-roman-to-integer](https://github.com/asu0609/repo/tree/master/0013-roman-to-integer) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/asu0609/repo/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0214-shortest-palindrome](https://github.com/asu0609/repo/tree/master/0214-shortest-palindrome) |
+| [0224-basic-calculator](https://github.com/asu0609/repo/tree/master/0224-basic-calculator) |
 | [0409-longest-palindrome](https://github.com/asu0609/repo/tree/master/0409-longest-palindrome) |
 | [0415-add-strings](https://github.com/asu0609/repo/tree/master/0415-add-strings) |
 | [0686-repeated-string-match](https://github.com/asu0609/repo/tree/master/0686-repeated-string-match) |
@@ -232,6 +234,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Stack
 |  |
 | ------- |
+| [0224-basic-calculator](https://github.com/asu0609/repo/tree/master/0224-basic-calculator) |
 | [0901-online-stock-span](https://github.com/asu0609/repo/tree/master/0901-online-stock-span) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/asu0609/repo/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 | [2104-sum-of-subarray-ranges](https://github.com/asu0609/repo/tree/master/2104-sum-of-subarray-ranges) |
@@ -252,4 +255,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0901-online-stock-span](https://github.com/asu0609/repo/tree/master/0901-online-stock-span) |
+## Recursion
+|  |
+| ------- |
+| [0224-basic-calculator](https://github.com/asu0609/repo/tree/master/0224-basic-calculator) |
 <!---LeetCode Topics End-->
