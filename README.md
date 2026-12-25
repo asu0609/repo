@@ -30,6 +30,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0455-assign-cookies](https://github.com/asu0609/repo/tree/master/0455-assign-cookies) |
 | [0540-single-element-in-a-sorted-array](https://github.com/asu0609/repo/tree/master/0540-single-element-in-a-sorted-array) |
 | [0704-binary-search](https://github.com/asu0609/repo/tree/master/0704-binary-search) |
+| [0739-daily-temperatures](https://github.com/asu0609/repo/tree/master/0739-daily-temperatures) |
 | [0860-lemonade-change](https://github.com/asu0609/repo/tree/master/0860-lemonade-change) |
 | [0907-sum-of-subarray-minimums](https://github.com/asu0609/repo/tree/master/0907-sum-of-subarray-minimums) |
 | [0912-sort-an-array](https://github.com/asu0609/repo/tree/master/0912-sort-an-array) |
@@ -241,6 +242,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0150-evaluate-reverse-polish-notation](https://github.com/asu0609/repo/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0224-basic-calculator](https://github.com/asu0609/repo/tree/master/0224-basic-calculator) |
 | [0232-implement-queue-using-stacks](https://github.com/asu0609/repo/tree/master/0232-implement-queue-using-stacks) |
+| [0739-daily-temperatures](https://github.com/asu0609/repo/tree/master/0739-daily-temperatures) |
 | [0901-online-stock-span](https://github.com/asu0609/repo/tree/master/0901-online-stock-span) |
 | [0907-sum-of-subarray-minimums](https://github.com/asu0609/repo/tree/master/0907-sum-of-subarray-minimums) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/asu0609/repo/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
@@ -248,6 +250,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Monotonic Stack
 |  |
 | ------- |
+| [0739-daily-temperatures](https://github.com/asu0609/repo/tree/master/0739-daily-temperatures) |
 | [0901-online-stock-span](https://github.com/asu0609/repo/tree/master/0901-online-stock-span) |
 | [0907-sum-of-subarray-minimums](https://github.com/asu0609/repo/tree/master/0907-sum-of-subarray-minimums) |
 | [2104-sum-of-subarray-ranges](https://github.com/asu0609/repo/tree/master/2104-sum-of-subarray-ranges) |
