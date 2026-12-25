@@ -19,6 +19,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/asu0609/repo/tree/master/0081-search-in-rotated-sorted-array-ii) |
 | [0136-single-number](https://github.com/asu0609/repo/tree/master/0136-single-number) |
 | [0137-single-number-ii](https://github.com/asu0609/repo/tree/master/0137-single-number-ii) |
+| [0150-evaluate-reverse-polish-notation](https://github.com/asu0609/repo/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/asu0609/repo/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0154-find-minimum-in-rotated-sorted-array-ii](https://github.com/asu0609/repo/tree/master/0154-find-minimum-in-rotated-sorted-array-ii) |
 | [0162-find-peak-element](https://github.com/asu0609/repo/tree/master/0162-find-peak-element) |
@@ -44,6 +45,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0012-integer-to-roman](https://github.com/asu0609/repo/tree/master/0012-integer-to-roman) |
 | [0013-roman-to-integer](https://github.com/asu0609/repo/tree/master/0013-roman-to-integer) |
 | [0048-rotate-image](https://github.com/asu0609/repo/tree/master/0048-rotate-image) |
+| [0150-evaluate-reverse-polish-notation](https://github.com/asu0609/repo/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0224-basic-calculator](https://github.com/asu0609/repo/tree/master/0224-basic-calculator) |
 | [0319-bulb-switcher](https://github.com/asu0609/repo/tree/master/0319-bulb-switcher) |
 | [0415-add-strings](https://github.com/asu0609/repo/tree/master/0415-add-strings) |
@@ -236,6 +238,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Stack
 |  |
 | ------- |
+| [0150-evaluate-reverse-polish-notation](https://github.com/asu0609/repo/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0224-basic-calculator](https://github.com/asu0609/repo/tree/master/0224-basic-calculator) |
 | [0232-implement-queue-using-stacks](https://github.com/asu0609/repo/tree/master/0232-implement-queue-using-stacks) |
 | [0901-online-stock-span](https://github.com/asu0609/repo/tree/master/0901-online-stock-span) |
